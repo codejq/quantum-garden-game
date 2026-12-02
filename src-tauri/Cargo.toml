@@ -1,6 +1,6 @@
 [package]
 name = "clean-garden"
-version = "0.1.0"
+version = "0.1.2"
 description = "Clean Garden"
 authors = ["Quantum Billing LLC"]
 edition = "2021"
